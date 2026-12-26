@@ -1,0 +1,41 @@
+[
+  {
+    "y": 2600,
+    "live": [
+      2600,
+      960
+    ],
+    "local": [
+      2600,
+      960
+    ],
+    "percentOver10": 0.403,
+    "meanChannelError": 0.184
+  },
+  {
+    "y": 4900,
+    "live": [
+      4900,
+      960
+    ],
+    "local": [
+      4900,
+      960
+    ],
+    "percentOver10": 0.042,
+    "meanChannelError": 0.017
+  },
+  {
+    "y": 6550,
+    "live": [
+      6550,
+      960
+    ],
+    "local": [
+      6550,
+      960
+    ],
+    "percentOver10": 0,
+    "meanChannelError": 0.001
+  }
+]

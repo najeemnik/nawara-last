@@ -1,0 +1,262 @@
+[
+  {
+    "name": "1366en-hero",
+    "live": [
+      0,
+      15120,
+      "ltr",
+      1,
+      39
+    ],
+    "local": [
+      0,
+      15120,
+      "ltr",
+      1,
+      39
+    ],
+    "errors": [],
+    "percentOver10": 1.541,
+    "meanChannelError": 0.403
+  },
+  {
+    "name": "1366en-works",
+    "live": [
+      9393,
+      15120,
+      "ltr",
+      1,
+      39
+    ],
+    "local": [
+      9393,
+      15120,
+      "ltr",
+      1,
+      39
+    ],
+    "errors": [],
+    "percentOver10": 0.003,
+    "meanChannelError": 0.037
+  },
+  {
+    "name": "1366en-viewer",
+    "live": [
+      9393,
+      15120,
+      "ltr",
+      1,
+      80
+    ],
+    "local": [
+      9393,
+      15120,
+      "ltr",
+      1,
+      80
+    ],
+    "errors": [],
+    "percentOver10": 0.113,
+    "meanChannelError": 0.026
+  },
+  {
+    "name": "1366fa-hero",
+    "live": [
+      0,
+      15415,
+      "rtl",
+      1,
+      39
+    ],
+    "local": [
+      0,
+      15415,
+      "rtl",
+      1,
+      39
+    ],
+    "errors": [],
+    "percentOver10": 0.049,
+    "meanChannelError": 0.011
+  },
+  {
+    "name": "1366fa-works",
+    "live": [
+      9393,
+      15415,
+      "rtl",
+      1,
+      39
+    ],
+    "local": [
+      9393,
+      15415,
+      "rtl",
+      1,
+      39
+    ],
+    "errors": [],
+    "percentOver10": 0.003,
+    "meanChannelError": 0.07
+  },
+  {
+    "name": "390en-hero",
+    "live": [
+      0,
+      16494,
+      "ltr",
+      1,
+      39
+    ],
+    "local": [
+      0,
+      16494,
+      "ltr",
+      1,
+      39
+    ],
+    "errors": [],
+    "percentOver10": 0.012,
+    "meanChannelError": 0.007
+  },
+  {
+    "name": "390en-works",
+    "live": [
+      9274,
+      16494,
+      "ltr",
+      1,
+      39
+    ],
+    "local": [
+      9274,
+      16494,
+      "ltr",
+      1,
+      39
+    ],
+    "errors": [],
+    "percentOver10": 0.001,
+    "meanChannelError": 0.041
+  },
+  {
+    "name": "390fa-hero",
+    "live": [
+      0,
+      16430,
+      "rtl",
+      1,
+      39
+    ],
+    "local": [
+      0,
+      16430,
+      "rtl",
+      1,
+      39
+    ],
+    "errors": [],
+    "percentOver10": 0.034,
+    "meanChannelError": 0.014
+  },
+  {
+    "name": "390fa-works",
+    "live": [
+      9274,
+      16430,
+      "rtl",
+      1,
+      39
+    ],
+    "local": [
+      9274,
+      16430,
+      "rtl",
+      1,
+      39
+    ],
+    "errors": [],
+    "percentOver10": 0.001,
+    "meanChannelError": 0.059
+  },
+  {
+    "name": "820en-hero",
+    "live": [
+      0,
+      17721,
+      "ltr",
+      1,
+      39
+    ],
+    "local": [
+      0,
+      17721,
+      "ltr",
+      1,
+      39
+    ],
+    "errors": [],
+    "percentOver10": 0.031,
+    "meanChannelError": 0.01
+  },
+  {
+    "name": "820en-works",
+    "live": [
+      11901,
+      17721,
+      "ltr",
+      1,
+      39
+    ],
+    "local": [
+      11901,
+      17721,
+      "ltr",
+      1,
+      39
+    ],
+    "errors": [],
+    "percentOver10": 0,
+    "meanChannelError": 0.014
+  },
+  {
+    "name": "820fa-hero",
+    "live": [
+      0,
+      17962,
+      "rtl",
+      1,
+      39
+    ],
+    "local": [
+      0,
+      17962,
+      "rtl",
+      1,
+      39
+    ],
+    "errors": [],
+    "percentOver10": 0.052,
+    "meanChannelError": 0.016
+  },
+  {
+    "name": "820fa-works",
+    "live": [
+      11901,
+      17962,
+      "rtl",
+      1,
+      39
+    ],
+    "local": [
+      11901,
+      17962,
+      "rtl",
+      1,
+      39
+    ],
+    "errors": [],
+    "percentOver10": 0,
+    "meanChannelError": 0.032
+  }
+]

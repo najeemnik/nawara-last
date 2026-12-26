@@ -1,0 +1,17 @@
+{
+  "name": "nawara-recovery",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node site.js dev",
+    "build": "node site.js build",
+    "start": "node site.js start",
+    "export": "node export.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.34.3"
+  }
+}

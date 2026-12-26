@@ -1,0 +1,100 @@
+{
+  "crane.glb": {
+    "triangles": 3756,
+    "errors": 0,
+    "warnings": 0,
+    "codes": [],
+    "notes": []
+  },
+  "darulaman-interior.glb": {
+    "triangles": 93418,
+    "errors": 0,
+    "warnings": 0,
+    "codes": [],
+    "notes": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "darulaman-tower.glb": {
+    "triangles": 26552,
+    "errors": 0,
+    "warnings": 0,
+    "codes": [],
+    "notes": []
+  },
+  "kabul-plaza-12.glb": {
+    "triangles": 58128,
+    "errors": 0,
+    "warnings": 0,
+    "codes": [],
+    "notes": []
+  },
+  "landscape.glb": {
+    "triangles": 217416,
+    "errors": 0,
+    "warnings": 0,
+    "codes": [],
+    "notes": []
+  },
+  "plaza-interior.glb": {
+    "triangles": 76176,
+    "errors": 0,
+    "warnings": 0,
+    "codes": [],
+    "notes": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "villa.glb": {
+    "triangles": 7908,
+    "errors": 0,
+    "warnings": 0,
+    "codes": [],
+    "notes": []
+  },
+  "villa0-interior.glb": {
+    "triangles": 68786,
+    "errors": 0,
+    "warnings": 0,
+    "codes": [],
+    "notes": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "villa1-interior.glb": {
+    "triangles": 63650,
+    "errors": 0,
+    "warnings": 0,
+    "codes": [],
+    "notes": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "villa2-interior.glb": {
+    "triangles": 65816,
+    "errors": 0,
+    "warnings": 0,
+    "codes": [],
+    "notes": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "work-13yuz.glb": {
+    "triangles": 228609,
+    "errors": 0,
+    "warnings": 0,
+    "codes": [],
+    "notes": [
+      "IMAGE_NPOT_DIMENSIONS"
+    ]
+  },
+  "work-1xijv.glb": {
+    "triangles": 64318,
+    "errors": 0,
+    "warnings": 0,
+    "codes": [],
+    "notes": [
+      "IMAGE_NPOT_DIMENSIONS"
+    ]
+  }
+}

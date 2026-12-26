@@ -1,0 +1,734 @@
+[
+  {
+    "path": "index.html",
+    "url": "https://nawara-group.vercel.app/",
+    "bytes": 192714,
+    "sha256": "459e6bac8e05a534a7a59062e81a54ac27b5560daf6f5292c9eaf3b9a4a11ab6"
+  },
+  {
+    "path": "robots.txt",
+    "url": "https://nawara-group.vercel.app/robots.txt",
+    "bytes": 110,
+    "sha256": "a86a29ed2141ee3f2832270f1dc30ec18f8b8ccf2ef65841e50214936ae8b97a"
+  },
+  {
+    "path": "sitemap.xml",
+    "url": "https://nawara-group.vercel.app/sitemap.xml",
+    "bytes": 227,
+    "sha256": "d94581ce0697627b5058ddc5dd27432e2dd5e65d78a62f802242d915b6f594f2"
+  },
+  {
+    "path": "sw.js",
+    "url": "https://nawara-group.vercel.app/sw.js",
+    "bytes": 6101,
+    "sha256": "cc8196ddf5fb25f74a9f796a59cafd207b286fc9de63774d57739fdc78faf30d"
+  },
+  {
+    "path": "assets/ar-U3nAGLnS.js",
+    "url": "https://nawara-group.vercel.app/assets/ar-U3nAGLnS.js",
+    "bytes": 6155,
+    "sha256": "bcf6f95b0dabb74cf3dfa4b62e9b49c7a32676c7948a5e7e50263ebf5fce1fb0"
+  },
+  {
+    "path": "assets/balcony-day-BB1E0H9s.avif",
+    "url": "https://nawara-group.vercel.app/assets/balcony-day-BB1E0H9s.avif",
+    "bytes": 101364,
+    "sha256": "05136bc6b8301dfced39e5931015fa8b80788d5115bbc5cc8cf6cbc173dfed01"
+  },
+  {
+    "path": "assets/balcony-day-BrPQcdoS.webp",
+    "url": "https://nawara-group.vercel.app/assets/balcony-day-BrPQcdoS.webp",
+    "bytes": 153082,
+    "sha256": "b275c2cf85d4f85cbedd523e346f9af2f5a8136ada0037b2ee45654ab8146d53"
+  },
+  {
+    "path": "assets/balcony-day-tall-DGMq9uD6.webp",
+    "url": "https://nawara-group.vercel.app/assets/balcony-day-tall-DGMq9uD6.webp",
+    "bytes": 71626,
+    "sha256": "12b363f480ebcf9828a1aad3a4f002b7e12074e54345ce24fe8788bccc3037ad"
+  },
+  {
+    "path": "assets/balcony-day-tall-DUlZ3gN1.avif",
+    "url": "https://nawara-group.vercel.app/assets/balcony-day-tall-DUlZ3gN1.avif",
+    "bytes": 47591,
+    "sha256": "1000fcff2c749be6955e7840f06efd86be65332ee6543bfd58e46b850bba2eb6"
+  },
+  {
+    "path": "assets/balcony-night-5D1oDpwU.avif",
+    "url": "https://nawara-group.vercel.app/assets/balcony-night-5D1oDpwU.avif",
+    "bytes": 83419,
+    "sha256": "b93dca2ab225481c5d97351d5083b87b85f6a17ef574614544477d237112b223"
+  },
+  {
+    "path": "assets/balcony-night-D0Uk3rUP.webp",
+    "url": "https://nawara-group.vercel.app/assets/balcony-night-D0Uk3rUP.webp",
+    "bytes": 117460,
+    "sha256": "e19b6fe2eea855a7e2cacb56a7cf548709f9862d7963f10f016193e887dd2c5b"
+  },
+  {
+    "path": "assets/balcony-night-tall-DcqzjHly.avif",
+    "url": "https://nawara-group.vercel.app/assets/balcony-night-tall-DcqzjHly.avif",
+    "bytes": 42866,
+    "sha256": "9b15ed87ad0ea377661471b02dc5b3c135e2b426bd2c8f43045ce43c33c0c58f"
+  },
+  {
+    "path": "assets/balcony-night-tall-DUglyDph.webp",
+    "url": "https://nawara-group.vercel.app/assets/balcony-night-tall-DUglyDph.webp",
+    "bytes": 61980,
+    "sha256": "2b2df343b0eea7f787a2c7be9581f59c6431e77a7dedc51258e205f02ea59d51"
+  },
+  {
+    "path": "assets/bed2-day-BB-PmCDt.webp",
+    "url": "https://nawara-group.vercel.app/assets/bed2-day-BB-PmCDt.webp",
+    "bytes": 95250,
+    "sha256": "e41a513b1df11054ae282f401c8aa6e9260a52f2fa2aff9059294a6e86e89963"
+  },
+  {
+    "path": "assets/bed2-day-DCf3eg5-.avif",
+    "url": "https://nawara-group.vercel.app/assets/bed2-day-DCf3eg5-.avif",
+    "bytes": 60437,
+    "sha256": "544d3d9d2324a313f8100b22090ffd0a8f4c7789b85f2a80bedf72a9bc043120"
+  },
+  {
+    "path": "assets/bed2-day-tall-BWtermKD.avif",
+    "url": "https://nawara-group.vercel.app/assets/bed2-day-tall-BWtermKD.avif",
+    "bytes": 33816,
+    "sha256": "3ee9abaf9cb8852795e865d5d43b50e1131d4637220254ef222b9d26dfb10af2"
+  },
+  {
+    "path": "assets/bed2-day-tall-W6tLGRk1.webp",
+    "url": "https://nawara-group.vercel.app/assets/bed2-day-tall-W6tLGRk1.webp",
+    "bytes": 53930,
+    "sha256": "cf94d84074cd05034dfcf4b15be009f09161c2281e7c12646a8e8b634fd481cc"
+  },
+  {
+    "path": "assets/bed2-night-DWOTQVT3.webp",
+    "url": "https://nawara-group.vercel.app/assets/bed2-night-DWOTQVT3.webp",
+    "bytes": 83646,
+    "sha256": "c3d933b7c3c2d6166722045dfb8037546f38a6d5747d0185834518d6cb1160da"
+  },
+  {
+    "path": "assets/bed2-night-R4WQzVvQ.avif",
+    "url": "https://nawara-group.vercel.app/assets/bed2-night-R4WQzVvQ.avif",
+    "bytes": 55483,
+    "sha256": "3307f7fee3babc8f91d94ec8bb87809eaddf428d972dabdd8521353f42e711c5"
+  },
+  {
+    "path": "assets/bed2-night-tall-0IUn4XYL.avif",
+    "url": "https://nawara-group.vercel.app/assets/bed2-night-tall-0IUn4XYL.avif",
+    "bytes": 32568,
+    "sha256": "193fb57f6a3d3ae999ae0e10dd32116847e9dc0b0c2eca17bbf2582fcf6bd72c"
+  },
+  {
+    "path": "assets/bed2-night-tall-Bp5UtwAg.webp",
+    "url": "https://nawara-group.vercel.app/assets/bed2-night-tall-Bp5UtwAg.webp",
+    "bytes": 49562,
+    "sha256": "bf20b8e90aada271fc3a1ef954276a1b26f28a2da2a45186654858c6cccc47e3"
+  },
+  {
+    "path": "assets/body-fa-DqlnTQfQ.woff2",
+    "url": "https://nawara-group.vercel.app/assets/body-fa-DqlnTQfQ.woff2",
+    "bytes": 21896,
+    "sha256": "610795727cd3d0e89f864ba139c53e9401b10b606b4e45c63390556e202838c7"
+  },
+  {
+    "path": "assets/body-la-ZA8XLCiE.woff2",
+    "url": "https://nawara-group.vercel.app/assets/body-la-ZA8XLCiE.woff2",
+    "bytes": 13660,
+    "sha256": "03bc12cbadd456900953354386092c5444ee605bec8aa9e5d2f16b48a1e7148b"
+  },
+  {
+    "path": "assets/convert.worker-6_ygYaoj.js",
+    "url": "https://nawara-group.vercel.app/assets/convert.worker-6_ygYaoj.js",
+    "bytes": 351956,
+    "sha256": "d4f254d3e327a316879df2533703f676ab43b048a565456f4ac7eefaf0286110"
+  },
+  {
+    "path": "assets/darulaman-day-2ZZcw34L.avif",
+    "url": "https://nawara-group.vercel.app/assets/darulaman-day-2ZZcw34L.avif",
+    "bytes": 106002,
+    "sha256": "516e5b2e4cc8723d652c38d84ed5b8682a36e200fdcc9149ded27853fd81d456"
+  },
+  {
+    "path": "assets/darulaman-day-DF2jSOc3.webp",
+    "url": "https://nawara-group.vercel.app/assets/darulaman-day-DF2jSOc3.webp",
+    "bytes": 147062,
+    "sha256": "63b3dbec0abfc542e9f80c4c6bcd6f9d3208229412c27c0d59d1a1efbac3fd6c"
+  },
+  {
+    "path": "assets/darulaman-night-B3w7M3-_.avif",
+    "url": "https://nawara-group.vercel.app/assets/darulaman-night-B3w7M3-_.avif",
+    "bytes": 188812,
+    "sha256": "e8f884bff889f1ad05ea8a98906da0189752aef62c81827a48244e345cf7b577"
+  },
+  {
+    "path": "assets/darulaman-night-C4a7RRn_.webp",
+    "url": "https://nawara-group.vercel.app/assets/darulaman-night-C4a7RRn_.webp",
+    "bytes": 306040,
+    "sha256": "daff20c6612667e8b6805939312ccd7406125c0aa00ae646b83783a1ed3d074e"
+  },
+  {
+    "path": "assets/darulaman-tower-5KXNqaF5.js",
+    "url": "https://nawara-group.vercel.app/assets/darulaman-tower-5KXNqaF5.js",
+    "bytes": 102691,
+    "sha256": "d0187e01e7582d804f2b88aa0092061877ec9275d63d83f8759074b88382e829"
+  },
+  {
+    "path": "assets/darulaman-tower-B_FiKPDt.webp",
+    "url": "https://nawara-group.vercel.app/assets/darulaman-tower-B_FiKPDt.webp",
+    "bytes": 78982,
+    "sha256": "7816c5101b36ed78dda3ef3821a6b19ee63d38e10d06d07e256aa6e6603c1ff8"
+  },
+  {
+    "path": "assets/darulaman-tower-s-CPs1f-Zg.avif",
+    "url": "https://nawara-group.vercel.app/assets/darulaman-tower-s-CPs1f-Zg.avif",
+    "bytes": 17926,
+    "sha256": "ccaf3ee2a535f344679be4c49069a62b5567ba4f21307162daecc674464488c8"
+  },
+  {
+    "path": "assets/darulaman-tower-s-fwUiWRdX.webp",
+    "url": "https://nawara-group.vercel.app/assets/darulaman-tower-s-fwUiWRdX.webp",
+    "bytes": 32300,
+    "sha256": "eb02851851180f803a911ee03683aa93c8bdc0c130dce4ce178e09f53d9b0035"
+  },
+  {
+    "path": "assets/darulaman-tower-VN9xoHFX.avif",
+    "url": "https://nawara-group.vercel.app/assets/darulaman-tower-VN9xoHFX.avif",
+    "bytes": 46197,
+    "sha256": "1c6db1cf991ed489bc09497de204b23c615d88a08a5ad195f1f47b078593f7fc"
+  },
+  {
+    "path": "assets/display-fa-BWgO6WrB.woff2",
+    "url": "https://nawara-group.vercel.app/assets/display-fa-BWgO6WrB.woff2",
+    "bytes": 9888,
+    "sha256": "cbd264eb81e0964d91783498d164c327c9d8b687b5748682f3d787d2113dbc42"
+  },
+  {
+    "path": "assets/display-la-BF56jETu.woff2",
+    "url": "https://nawara-group.vercel.app/assets/display-la-BF56jETu.woff2",
+    "bytes": 6720,
+    "sha256": "f9498d4383da3c2866934eb5d2102017621110f5437e5c3dd1395a2ac7f07846"
+  },
+  {
+    "path": "assets/draco_decoder-C32yEggz.wasm",
+    "url": "https://nawara-group.vercel.app/assets/draco_decoder-C32yEggz.wasm",
+    "bytes": 285747,
+    "sha256": "c55a594e8ffd18426d36b27fea9618af3df5e173640a3e56d46f09d76f0574f2"
+  },
+  {
+    "path": "assets/draco_decoder-fzg4nYZr.js",
+    "url": "https://nawara-group.vercel.app/assets/draco_decoder-fzg4nYZr.js",
+    "bytes": 719410,
+    "sha256": "30e4d486fa020737af10e3c56197693e5b904bdc05b8bfa5d7b06751dec6da04"
+  },
+  {
+    "path": "assets/draco_decoder-Z1_iN-Ht.wasm",
+    "url": "https://nawara-group.vercel.app/assets/draco_decoder-Z1_iN-Ht.wasm",
+    "bytes": 192420,
+    "sha256": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac"
+  },
+  {
+    "path": "assets/draco_wasm_wrapper-DxJM36Ib.js",
+    "url": "https://nawara-group.vercel.app/assets/draco_wasm_wrapper-DxJM36Ib.js",
+    "bytes": 58763,
+    "sha256": "e8049906ef3f8f75d3456c22a3f31bfdfe5b5b5bd09ccdec613b9e9a49d554d8"
+  },
+  {
+    "path": "assets/draco_wasm_wrapper-fZCQGLGb.js",
+    "url": "https://nawara-group.vercel.app/assets/draco_wasm_wrapper-fZCQGLGb.js",
+    "bytes": 58456,
+    "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6"
+  },
+  {
+    "path": "assets/first-BvNaqPTb.webp",
+    "url": "https://nawara-group.vercel.app/assets/first-BvNaqPTb.webp",
+    "bytes": 73258,
+    "sha256": "5f2e80ec172581f5dbd1ee65e078b65a54a305d54fd3543a5e938e32930b1247"
+  },
+  {
+    "path": "assets/first-en-COQkZ-DH.avif",
+    "url": "https://nawara-group.vercel.app/assets/first-en-COQkZ-DH.avif",
+    "bytes": 40902,
+    "sha256": "7b0a893191368ddfb76b6685b017986eca40caab187352181027b9df755fdc75"
+  },
+  {
+    "path": "assets/first-en-DoLMNESI.webp",
+    "url": "https://nawara-group.vercel.app/assets/first-en-DoLMNESI.webp",
+    "bytes": 72006,
+    "sha256": "d6cc93105fa9585091bbefc64155b4bdedd63ed56458c8aaff1fb4bb2e22294b"
+  },
+  {
+    "path": "assets/first-tall-OBAUlQUT.avif",
+    "url": "https://nawara-group.vercel.app/assets/first-tall-OBAUlQUT.avif",
+    "bytes": 25430,
+    "sha256": "e223c6ff295a8e2d838b53752cc4dccc5ed171da45815141347fc7cd94618e44"
+  },
+  {
+    "path": "assets/first-tall-wkN9Mv36.webp",
+    "url": "https://nawara-group.vercel.app/assets/first-tall-wkN9Mv36.webp",
+    "bytes": 44308,
+    "sha256": "fd8b647b7449fb3e9ec7f1623094bbd0f7fd4255b4fbdcf919f5511111bd7711"
+  },
+  {
+    "path": "assets/first-T_Vb9wYQ.avif",
+    "url": "https://nawara-group.vercel.app/assets/first-T_Vb9wYQ.avif",
+    "bytes": 41091,
+    "sha256": "76bc64c92004210daf93ec4b045ec18efb737806f909beb8649033109616ad75"
+  },
+  {
+    "path": "assets/glide-BsPISDPa.js",
+    "url": "https://nawara-group.vercel.app/assets/glide-BsPISDPa.js",
+    "bytes": 913,
+    "sha256": "715cc242a39895182dda89ef94aaa1e9e089d6051d8fa88c6430e4a7d93ae527"
+  },
+  {
+    "path": "assets/index-1X2kvSOU.js",
+    "url": "https://nawara-group.vercel.app/assets/index-1X2kvSOU.js",
+    "bytes": 94340,
+    "sha256": "c49ee7b3c1732313202301ccd867b110ebb6510a615763c7b65bc2cc35732c6e"
+  },
+  {
+    "path": "assets/interior.worker-BgmV9hCX.js",
+    "url": "https://nawara-group.vercel.app/assets/interior.worker-BgmV9hCX.js",
+    "bytes": 178351,
+    "sha256": "b6489228981619bda909480727381c641bdba0690b8f9a53fed6388614fc518c"
+  },
+  {
+    "path": "assets/kabul-plaza-12-B36n7gNE.avif",
+    "url": "https://nawara-group.vercel.app/assets/kabul-plaza-12-B36n7gNE.avif",
+    "bytes": 94454,
+    "sha256": "624f69201ee3e096a04b2f4ee8e94256ae1760465bbf23044a1d6ff68a2ee099"
+  },
+  {
+    "path": "assets/kabul-plaza-12-DV7NgPsE.webp",
+    "url": "https://nawara-group.vercel.app/assets/kabul-plaza-12-DV7NgPsE.webp",
+    "bytes": 135970,
+    "sha256": "6e2a4f99dbf982e4facd6005b0adbd460fb137b2075c25c0ad0db7e80d7ce44c"
+  },
+  {
+    "path": "assets/kabul-plaza-12-render-C_GlmYRu.webp",
+    "url": "https://nawara-group.vercel.app/assets/kabul-plaza-12-render-C_GlmYRu.webp",
+    "bytes": 151756,
+    "sha256": "ffcfe98e9efe4bbe631a46f58548d624fb0029e198da45e55b0170231ed3d742"
+  },
+  {
+    "path": "assets/kabul-plaza-12-render-DXwV6-jd.avif",
+    "url": "https://nawara-group.vercel.app/assets/kabul-plaza-12-render-DXwV6-jd.avif",
+    "bytes": 63798,
+    "sha256": "6ea6c1ee686c9923479ddf237aba8bf7865e9c4e6377c5f1d9c4f5a66b2133de"
+  },
+  {
+    "path": "assets/kabul-plaza-12-render-s-Br0KjLJ1.webp",
+    "url": "https://nawara-group.vercel.app/assets/kabul-plaza-12-render-s-Br0KjLJ1.webp",
+    "bytes": 54332,
+    "sha256": "8f36216163eac51c3bb44dc04c9059b3c27e6e04f33ee9e07267429a8511f4bf"
+  },
+  {
+    "path": "assets/kabul-plaza-12-render-s-COGyZkVX.avif",
+    "url": "https://nawara-group.vercel.app/assets/kabul-plaza-12-render-s-COGyZkVX.avif",
+    "bytes": 24850,
+    "sha256": "182a5a92f5e5ec7bd905b05ecd3f53487553621e2f6808563fc3aed202001415"
+  },
+  {
+    "path": "assets/kabul-plaza-12-s-7_aCnmpI.webp",
+    "url": "https://nawara-group.vercel.app/assets/kabul-plaza-12-s-7_aCnmpI.webp",
+    "bytes": 53604,
+    "sha256": "1dc8e6e848538d08784a51898398c0eb658fb825b1e939ffd73b9d90702e9c96"
+  },
+  {
+    "path": "assets/kabul-plaza-12-s-Wtmed8si.avif",
+    "url": "https://nawara-group.vercel.app/assets/kabul-plaza-12-s-Wtmed8si.avif",
+    "bytes": 35827,
+    "sha256": "f5b07d6822f4d2dfb5a0fb3dcd88899cf97fdaa3b690cf986a42c9f335bbb1d5"
+  },
+  {
+    "path": "assets/kitchen-day-Bc3mTis5.avif",
+    "url": "https://nawara-group.vercel.app/assets/kitchen-day-Bc3mTis5.avif",
+    "bytes": 43009,
+    "sha256": "abcdd01628cd27ab1f79fc26b523422ae69385709eacb1b58aee823f9100f3e3"
+  },
+  {
+    "path": "assets/kitchen-day-D2Dv7HFK.webp",
+    "url": "https://nawara-group.vercel.app/assets/kitchen-day-D2Dv7HFK.webp",
+    "bytes": 77342,
+    "sha256": "91a6cc2e304482476866adb3e3c609aa80f6dd4fe039e6b3a7d82ae0a5e99ab1"
+  },
+  {
+    "path": "assets/kitchen-day-tall-BY7a6_kk.avif",
+    "url": "https://nawara-group.vercel.app/assets/kitchen-day-tall-BY7a6_kk.avif",
+    "bytes": 27749,
+    "sha256": "4c6dee0adaf03fd3ddd4e3efb3e70a5bdc28dee8cb213d373828ad69c8746d7e"
+  },
+  {
+    "path": "assets/kitchen-day-tall-C8CPvSJ6.webp",
+    "url": "https://nawara-group.vercel.app/assets/kitchen-day-tall-C8CPvSJ6.webp",
+    "bytes": 49072,
+    "sha256": "660722ba35ce2afba85f167361fe1df291bcf601a3e08d4e9527094fe588c499"
+  },
+  {
+    "path": "assets/kitchen-night-CAEQWhx9.webp",
+    "url": "https://nawara-group.vercel.app/assets/kitchen-night-CAEQWhx9.webp",
+    "bytes": 71686,
+    "sha256": "21f2fe48aa95b967605b9ababe34bb4341d9d7c395dd2872a67568055bfb817d"
+  },
+  {
+    "path": "assets/kitchen-night-DZK8KC44.avif",
+    "url": "https://nawara-group.vercel.app/assets/kitchen-night-DZK8KC44.avif",
+    "bytes": 41804,
+    "sha256": "0ed8a06e3744a46e1df37d835ea06f937ab5f8e43d05b1196c86b3aeba464342"
+  },
+  {
+    "path": "assets/kitchen-night-tall-BcXzQ2LV.webp",
+    "url": "https://nawara-group.vercel.app/assets/kitchen-night-tall-BcXzQ2LV.webp",
+    "bytes": 45734,
+    "sha256": "2bfdbc766902991dc0b921f9d0b4d6b9e8653377354473edc3f856c03599ecd2"
+  },
+  {
+    "path": "assets/kitchen-night-tall-CnEHTusL.avif",
+    "url": "https://nawara-group.vercel.app/assets/kitchen-night-tall-CnEHTusL.avif",
+    "bytes": 27557,
+    "sha256": "add7232e3a9f29f86423a112e600f15f557e4b652ae691049cbca058529c1ceb"
+  },
+  {
+    "path": "assets/main-ZaseXd5A.js",
+    "url": "https://nawara-group.vercel.app/assets/main-ZaseXd5A.js",
+    "bytes": 172532,
+    "sha256": "8fbbf5135556ce4bd546eb43e1d5adb26dbe3301ad12fd9c5493f730af62e660"
+  },
+  {
+    "path": "assets/marble-BKeQjZ2f.avif",
+    "url": "https://nawara-group.vercel.app/assets/marble-BKeQjZ2f.avif",
+    "bytes": 5954,
+    "sha256": "082b595df6dd412b375642cf0a7726541d36773682ef283cc29c5442f03f0d7a"
+  },
+  {
+    "path": "assets/marble-CloETiVZ.webp",
+    "url": "https://nawara-group.vercel.app/assets/marble-CloETiVZ.webp",
+    "bytes": 12006,
+    "sha256": "4af5427b32193a0a71d1725ef2841afdff6ab155833e4a514457a2f0448816d0"
+  },
+  {
+    "path": "assets/parcel.worker-DJ-aooFn.js",
+    "url": "https://nawara-group.vercel.app/assets/parcel.worker-DJ-aooFn.js",
+    "bytes": 31953,
+    "sha256": "4d25618dedeece99cb583b049b7874a37136db93ece4a65afe6cedea63c5ef29"
+  },
+  {
+    "path": "assets/parquet-CPmXi3eN.avif",
+    "url": "https://nawara-group.vercel.app/assets/parquet-CPmXi3eN.avif",
+    "bytes": 21669,
+    "sha256": "7746830743ceee2b545c8db979ae6f26a3b7d416bb16d3b10b73c36149c2937d"
+  },
+  {
+    "path": "assets/parquet-DaLeuqsr.webp",
+    "url": "https://nawara-group.vercel.app/assets/parquet-DaLeuqsr.webp",
+    "bytes": 53324,
+    "sha256": "ac615c79a40b2c4d2d4f6179ba0ac0d9849fa0e1cca9db194bd231664a0c574e"
+  },
+  {
+    "path": "assets/plaza-day-CsPLxSR6.webp",
+    "url": "https://nawara-group.vercel.app/assets/plaza-day-CsPLxSR6.webp",
+    "bytes": 172464,
+    "sha256": "f658d3c557bbf8d49cbaa11d8cfe372453bd9463f40d7f388ec1aea8ef89f179"
+  },
+  {
+    "path": "assets/plaza-day-DvEwNzot.avif",
+    "url": "https://nawara-group.vercel.app/assets/plaza-day-DvEwNzot.avif",
+    "bytes": 126925,
+    "sha256": "462caa78c0789a2bd8d4b85cd28a47d393629faa217dbb0611bfe3aad7f4131b"
+  },
+  {
+    "path": "assets/plaza-night-By0xJbq6.webp",
+    "url": "https://nawara-group.vercel.app/assets/plaza-night-By0xJbq6.webp",
+    "bytes": 335980,
+    "sha256": "84a1a3b7a34fd466d375f7bd0c7ba494c0991f09a4f63afad8eba777c36933f9"
+  },
+  {
+    "path": "assets/plaza-night-Do2A_1jB.avif",
+    "url": "https://nawara-group.vercel.app/assets/plaza-night-Do2A_1jB.avif",
+    "bytes": 207327,
+    "sha256": "e35db3e623d440e6bccbece193d887ec6c8dcf9470a3fc1d73527cbfbb91a8f5"
+  },
+  {
+    "path": "assets/prep-Dcd9Zats.js",
+    "url": "https://nawara-group.vercel.app/assets/prep-Dcd9Zats.js",
+    "bytes": 578,
+    "sha256": "07271c1012a9fcc2e5262acf973c8a92a35573997d819c0da92708be5ca97840"
+  },
+  {
+    "path": "assets/prep.worker-D4Mm6Khj.js",
+    "url": "https://nawara-group.vercel.app/assets/prep.worker-D4Mm6Khj.js",
+    "bytes": 141792,
+    "sha256": "9f669e3b59a385c2c6d1c398a8014d1e1db7453d205b3ad671db1056c73cebb6"
+  },
+  {
+    "path": "assets/prints-BNdybd7L.webp",
+    "url": "https://nawara-group.vercel.app/assets/prints-BNdybd7L.webp",
+    "bytes": 366668,
+    "sha256": "915a43409759d26e9fb97df382be676fec2d1114ee66a401734ff3d2e6a34ec7"
+  },
+  {
+    "path": "assets/prints-BrfbabZR.avif",
+    "url": "https://nawara-group.vercel.app/assets/prints-BrfbabZR.avif",
+    "bytes": 139714,
+    "sha256": "98d99050c002dac38668ea7988c791ff45b40a821178eedea0935e0efe242e52"
+  },
+  {
+    "path": "assets/salon-day-B7lbKpvs.avif",
+    "url": "https://nawara-group.vercel.app/assets/salon-day-B7lbKpvs.avif",
+    "bytes": 49986,
+    "sha256": "2c3e0200abe37b445d64a6e4f40f62c614dabcfed1f238286ca7eb47b40f7c6a"
+  },
+  {
+    "path": "assets/salon-day-Dkj6Bhgk.webp",
+    "url": "https://nawara-group.vercel.app/assets/salon-day-Dkj6Bhgk.webp",
+    "bytes": 75554,
+    "sha256": "440de155bec189df3c2b506e9ef1683212cbeb35839b4e794cf97b6859fdce17"
+  },
+  {
+    "path": "assets/salon-day-tall-BLytAn32.webp",
+    "url": "https://nawara-group.vercel.app/assets/salon-day-tall-BLytAn32.webp",
+    "bytes": 46160,
+    "sha256": "3d651662df700e6fe10585d03644e3db0439be4a7ad48768592bac35f7e11552"
+  },
+  {
+    "path": "assets/salon-day-tall-CSpSJ9Pl.avif",
+    "url": "https://nawara-group.vercel.app/assets/salon-day-tall-CSpSJ9Pl.avif",
+    "bytes": 30665,
+    "sha256": "946c896e65c7636faae3f1e9aacb47c5aad76bc2801470cf3e7852b9d451efa5"
+  },
+  {
+    "path": "assets/salon-night-BemI0Z-Z.webp",
+    "url": "https://nawara-group.vercel.app/assets/salon-night-BemI0Z-Z.webp",
+    "bytes": 73426,
+    "sha256": "32b9ad84c57a283763a8896b3e312a885f8da015126ecd0854ca34ce257d29ae"
+  },
+  {
+    "path": "assets/salon-night-C5ggKgRK.avif",
+    "url": "https://nawara-group.vercel.app/assets/salon-night-C5ggKgRK.avif",
+    "bytes": 49022,
+    "sha256": "412a6a9872234ca4bc94cae3a5494941ddc324fc0f1836e655f547af2aaea255"
+  },
+  {
+    "path": "assets/salon-night-tall-C0j_KI3x.avif",
+    "url": "https://nawara-group.vercel.app/assets/salon-night-tall-C0j_KI3x.avif",
+    "bytes": 30511,
+    "sha256": "446cbe733b5f42b1e221a1cd96f096e45f000a59c7077cdd133f2160df694763"
+  },
+  {
+    "path": "assets/salon-night-tall-FzOtAvwY.webp",
+    "url": "https://nawara-group.vercel.app/assets/salon-night-tall-FzOtAvwY.webp",
+    "bytes": 46560,
+    "sha256": "cab8b638896c1b2afc6816313ead88dbbbc42efe682939110934d1fb7a862860"
+  },
+  {
+    "path": "assets/src-DhjMpJjr.css",
+    "url": "https://nawara-group.vercel.app/assets/src-DhjMpJjr.css",
+    "bytes": 102216,
+    "sha256": "0b73f3a37a484022d38d5c0c34d6f47b03b5bca594fa387e8f2ce7aeaf9916f1"
+  },
+  {
+    "path": "assets/src-DiA8kKUS.js",
+    "url": "https://nawara-group.vercel.app/assets/src-DiA8kKUS.js",
+    "bytes": 279178,
+    "sha256": "d511edfc26a9d8d73e6fa1f8534005406ddd36c042d450260b1ff4571c449f6f"
+  },
+  {
+    "path": "assets/stuff-DfcyN_ng.js",
+    "url": "https://nawara-group.vercel.app/assets/stuff-DfcyN_ng.js",
+    "bytes": 12428,
+    "sha256": "be72e81f62a03adf344552d66d1e2256f220089922ad7b75396b08017b9cd286"
+  },
+  {
+    "path": "assets/three.module-CCLKIUXw.js",
+    "url": "https://nawara-group.vercel.app/assets/three.module-CCLKIUXw.js",
+    "bytes": 586777,
+    "sha256": "d0e908b7aac7dacb6f53b912ea0e2537ff696b3621ecc62f1dec2d082cd6f5e7"
+  },
+  {
+    "path": "assets/USDZExporter-yYVZbkhi.js",
+    "url": "https://nawara-group.vercel.app/assets/USDZExporter-yYVZbkhi.js",
+    "bytes": 26165,
+    "sha256": "0d489c344a17472e724fcc51267348bbb007443520a72d0f6018320378fad577"
+  },
+  {
+    "path": "assets/Viewer-DIfeNEUi.js",
+    "url": "https://nawara-group.vercel.app/assets/Viewer-DIfeNEUi.js",
+    "bytes": 30279,
+    "sha256": "c4eda3985530993299b8c93d05f4dc332563172d060c8bd40e88bb9bbce8b420"
+  },
+  {
+    "path": "assets/villa-BfEZV5b2.webp",
+    "url": "https://nawara-group.vercel.app/assets/villa-BfEZV5b2.webp",
+    "bytes": 94934,
+    "sha256": "0619a8f5787c7bd7f5056be4b6a13270fd9209e5aa59897a07b1ce693413f6f8"
+  },
+  {
+    "path": "assets/villa-KH-0GKiI.avif",
+    "url": "https://nawara-group.vercel.app/assets/villa-KH-0GKiI.avif",
+    "bytes": 75079,
+    "sha256": "2bb794f2406f566d07bb681427a201c5ee8d267b699240a8dce48077f1143a10"
+  },
+  {
+    "path": "assets/villa-oTqeWzQv.js",
+    "url": "https://nawara-group.vercel.app/assets/villa-oTqeWzQv.js",
+    "bytes": 21085,
+    "sha256": "e518c1505e3e68d65d82de9a35742322516bafe555e319bb88d7cfedf0e7f3cf"
+  },
+  {
+    "path": "assets/villa-s-CU0xsRDc.avif",
+    "url": "https://nawara-group.vercel.app/assets/villa-s-CU0xsRDc.avif",
+    "bytes": 29880,
+    "sha256": "2d4af2b44db3aedf23e8fa3955656b932a5e8d077a999193c90916954204f1a5"
+  },
+  {
+    "path": "assets/villa-s-O4lskRin.webp",
+    "url": "https://nawara-group.vercel.app/assets/villa-s-O4lskRin.webp",
+    "bytes": 40422,
+    "sha256": "6844e0959efdff056039a2fff63c55dff36cc9d138e4b649300be63d998f46a5"
+  },
+  {
+    "path": "assets/villa-tall-Bi5O5gvl.webp",
+    "url": "https://nawara-group.vercel.app/assets/villa-tall-Bi5O5gvl.webp",
+    "bytes": 64078,
+    "sha256": "6f60deb3bf402cf2fcd7c5d149fc6affb197243b41a08f7820c72e6149774e32"
+  },
+  {
+    "path": "assets/villa-tall-D-prwiw7.avif",
+    "url": "https://nawara-group.vercel.app/assets/villa-tall-D-prwiw7.avif",
+    "bytes": 50287,
+    "sha256": "6475d1d3e0689223cec0e7e770c3d08d3dd4e6920b33e086de43c40a7686d005"
+  },
+  {
+    "path": "assets/villa0-day-5gY2K3Aa.webp",
+    "url": "https://nawara-group.vercel.app/assets/villa0-day-5gY2K3Aa.webp",
+    "bytes": 97326,
+    "sha256": "55015ce86f5d02d3756b911b6dea7b040c26ebf4636ca4acc8f07d4b3afbec18"
+  },
+  {
+    "path": "assets/villa0-day-DqWcTl29.avif",
+    "url": "https://nawara-group.vercel.app/assets/villa0-day-DqWcTl29.avif",
+    "bytes": 69560,
+    "sha256": "c27be2d2b5341458126e002ebf083c35b8337431b631147ed113ccf0ac1cadc0"
+  },
+  {
+    "path": "assets/villa0-night-CY_LA761.avif",
+    "url": "https://nawara-group.vercel.app/assets/villa0-night-CY_LA761.avif",
+    "bytes": 117708,
+    "sha256": "bf84eb8a9ae066efd3809146501b3a7d3974222be0cf785826d45e4d30bf6935"
+  },
+  {
+    "path": "assets/villa0-night-DduE7VaC.webp",
+    "url": "https://nawara-group.vercel.app/assets/villa0-night-DduE7VaC.webp",
+    "bytes": 180634,
+    "sha256": "69baa0c239148748e9acf9846791bd0c39dc571d90b5474c21521e332829a6ea"
+  },
+  {
+    "path": "assets/villa1-day-BVaUKZeI.webp",
+    "url": "https://nawara-group.vercel.app/assets/villa1-day-BVaUKZeI.webp",
+    "bytes": 102828,
+    "sha256": "9755d55b991eb3b00dd0e687157d67cc8cd04ffdf0061e337cba577798f48a9b"
+  },
+  {
+    "path": "assets/villa1-day-C9LOQduP.avif",
+    "url": "https://nawara-group.vercel.app/assets/villa1-day-C9LOQduP.avif",
+    "bytes": 73554,
+    "sha256": "78ad5be5cc0796337f824e4be7c6067e701a897a680121cff9cc9215e9d9922d"
+  },
+  {
+    "path": "assets/villa1-night-CkcVcJ_N.avif",
+    "url": "https://nawara-group.vercel.app/assets/villa1-night-CkcVcJ_N.avif",
+    "bytes": 119645,
+    "sha256": "4129016aee4c4e7357c2b5bab6dd6aee4893f868d90f07a2d4061dd11ead1658"
+  },
+  {
+    "path": "assets/villa1-night-D2lF7vm9.webp",
+    "url": "https://nawara-group.vercel.app/assets/villa1-night-D2lF7vm9.webp",
+    "bytes": 190810,
+    "sha256": "ba0331511f6b69a1b6662619157d4bbf7f5334ffb7e559397b910b9c72d30404"
+  },
+  {
+    "path": "assets/villa2-day-CkAaAxX2.webp",
+    "url": "https://nawara-group.vercel.app/assets/villa2-day-CkAaAxX2.webp",
+    "bytes": 102020,
+    "sha256": "01b96466d0102dba77a8345cb1ab4432015670247ec9dc931cda1a44df85c5d2"
+  },
+  {
+    "path": "assets/villa2-day-DYIIEKj7.avif",
+    "url": "https://nawara-group.vercel.app/assets/villa2-day-DYIIEKj7.avif",
+    "bytes": 71797,
+    "sha256": "19a0fc3b7063094797a6f40e4b0454dffdc20ff0f9520db8010b2293f19dcb01"
+  },
+  {
+    "path": "assets/villa2-night-CvKy2VaY.webp",
+    "url": "https://nawara-group.vercel.app/assets/villa2-night-CvKy2VaY.webp",
+    "bytes": 190540,
+    "sha256": "dca877546556548d11faee89489ac91d806b71063616a07a7ffc05fe4d29cc27"
+  },
+  {
+    "path": "assets/villa2-night-DfRGtWO_.avif",
+    "url": "https://nawara-group.vercel.app/assets/villa2-night-DfRGtWO_.avif",
+    "bytes": 120703,
+    "sha256": "984ff31b358524646e829dc929be7d86b80db8a29799d33de0a33e1b7d3b54c2"
+  },
+  {
+    "path": "assets/wood-B0NVAnLp.webp",
+    "url": "https://nawara-group.vercel.app/assets/wood-B0NVAnLp.webp",
+    "bytes": 7042,
+    "sha256": "490fec787ef2a0e85b2b376149c15d646dfb65d3f0a77472765cf350cf86dc0d"
+  },
+  {
+    "path": "assets/World-DKT6vSUj.js",
+    "url": "https://nawara-group.vercel.app/assets/World-DKT6vSUj.js",
+    "bytes": 293478,
+    "sha256": "d1741ff14b351b498872f247d695f244d7303ca405bf98a3b3a0f7d7559f84f6"
+  },
+  {
+    "path": "en/index.html",
+    "url": "https://nawara-group.vercel.app/en/",
+    "bytes": 190110,
+    "sha256": "e1ad7c1f4553610a961c3511d017af59294f59e50b3cbbb3c17c0a29149b9a64"
+  },
+  {
+    "path": "projects/list.json",
+    "url": "https://nawara-group.vercel.app/api/panel?do=list",
+    "bytes": 10450,
+    "sha256": "865da346060bf202f30724f6807b7fd48d8466a28af9f32a2e8ce6cb05e7c52e"
+  },
+  {
+    "path": "projects/work-13yuz-3bfed908b3e2f5076f.bin",
+    "url": "https://nawara-group.vercel.app/api/panel?do=file&name=work-13yuz-3bfed908b3e2f5076f.bin",
+    "bytes": 1389734,
+    "sha256": "40a30bbffc8608e536b9c337bf2f9ee354165e016c225f167b57f73b2bae84ce"
+  },
+  {
+    "path": "projects/work-13yuz-d89caf519d722916f3-18yv.bin",
+    "url": "https://nawara-group.vercel.app/api/panel?do=file&name=work-13yuz-d89caf519d722916f3-18yv.bin",
+    "bytes": 58279,
+    "sha256": "ed03bfb768b44f1c206f5c931d006f16ad7c87ae721808e867d82819bd803a85"
+  },
+  {
+    "path": "projects/work-13yuz-f19ecde680d59669e7-69o7.jpg",
+    "url": "https://nawara-group.vercel.app/api/panel?do=file&name=work-13yuz-f19ecde680d59669e7-69o7.jpg",
+    "bytes": 292471,
+    "sha256": "6fbc2a71966fc2d82f0e1ca13b2ab3904b3d2ec45c389fcef0e720a5333a0dae"
+  },
+  {
+    "path": "projects/work-1xijv-18ff30258e79ff8420-8ivy.bin",
+    "url": "https://nawara-group.vercel.app/api/panel?do=file&name=work-1xijv-18ff30258e79ff8420-8ivy.bin",
+    "bytes": 397726,
+    "sha256": "61d6c8eaf8115a0d2b070c3d656fcf9b4039388d50350f58567ed393412f29be"
+  },
+  {
+    "path": "projects/work-1xijv-8d9366f70be431a650-16n0.bin",
+    "url": "https://nawara-group.vercel.app/api/panel?do=file&name=work-1xijv-8d9366f70be431a650-16n0.bin",
+    "bytes": 55260,
+    "sha256": "a0dad0a82a328caa5c85f54a1a2d739782ba41e8be8ec46f6df26e32c1895e4a"
+  },
+  {
+    "path": "projects/work-1xijv-a4fbb9b7d20cd093d3-54fp.jpg",
+    "url": "https://nawara-group.vercel.app/api/panel?do=file&name=work-1xijv-a4fbb9b7d20cd093d3-54fp.jpg",
+    "bytes": 239029,
+    "sha256": "2c5982e3bf40641eebd6928aef8bcc79370984906ab66516520e920b2534d4a2"
+  }
+]
