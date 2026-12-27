@@ -14217,7 +14217,7 @@ var yr = (e, t, n) => !(Math.abs(e) < n[0] + 2 && Math.abs(t) < n[1] + 2) && !(M
   Er = ({ was: e, past: t, use: n, ...r }) => r,
   j = `modulepreload`,
   ei = function (e) {
-    return `/` + e;
+    return `/nawara-last/` + e;
   },
   ti = {},
   ni = {},
