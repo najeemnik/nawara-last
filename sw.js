@@ -1,0 +1,29 @@
+// سایت بی انترنت: چیزی که یک بار باز شد، بار دیگر از خود تلفون یا کمپیوتر می‌آید. فقط سایت؛ پنل همیشه از سرور است.
+// vite.config.js این فایل را به /sw.js می‌برد و نام فایل‌های همان نسخه را در ASSETS می‌نویسد، تا فایل‌های نسخه‌های پیشین پاک شود
+const ASSETS = ["content.js","camera.js","index-1X2kvSOU.js","USDZExporter-yYVZbkhi.js","Viewer-DIfeNEUi.js","World-DKT6vSUj.js","ar-U3nAGLnS.js","darulaman-tower-5KXNqaF5.js","glide-BsPISDPa.js","main-ZaseXd5A.js","prep-Dcd9Zats.js","src-DiA8kKUS.js","stuff-DfcyN_ng.js","three.module-CCLKIUXw.js","villa-oTqeWzQv.js","balcony-day-BB1E0H9s.avif","balcony-day-BrPQcdoS.webp","balcony-day-tall-DGMq9uD6.webp","balcony-day-tall-DUlZ3gN1.avif","balcony-night-5D1oDpwU.avif","balcony-night-D0Uk3rUP.webp","balcony-night-tall-DUglyDph.webp","balcony-night-tall-DcqzjHly.avif","bed2-day-BB-PmCDt.webp","bed2-day-DCf3eg5-.avif","bed2-day-tall-BWtermKD.avif","bed2-day-tall-W6tLGRk1.webp","bed2-night-DWOTQVT3.webp","bed2-night-R4WQzVvQ.avif","bed2-night-tall-0IUn4XYL.avif","bed2-night-tall-Bp5UtwAg.webp","body-fa-DqlnTQfQ.woff2","body-la-ZA8XLCiE.woff2","convert.worker-6_ygYaoj.js","darulaman-day-2ZZcw34L.avif","darulaman-day-DF2jSOc3.webp","darulaman-night-B3w7M3-_.avif","darulaman-night-C4a7RRn_.webp","darulaman-tower-B_FiKPDt.webp","darulaman-tower-VN9xoHFX.avif","darulaman-tower-s-CPs1f-Zg.avif","darulaman-tower-s-fwUiWRdX.webp","display-fa-BWgO6WrB.woff2","display-la-BF56jETu.woff2","first-BvNaqPTb.webp","first-T_Vb9wYQ.avif","first-en-COQkZ-DH.avif","first-en-DoLMNESI.webp","first-tall-OBAUlQUT.avif","first-tall-wkN9Mv36.webp","interior.worker-BgmV9hCX.js","kabul-plaza-12-B36n7gNE.avif","kabul-plaza-12-DV7NgPsE.webp","kabul-plaza-12-render-C_GlmYRu.webp","kabul-plaza-12-render-DXwV6-jd.avif","kabul-plaza-12-render-s-Br0KjLJ1.webp","kabul-plaza-12-render-s-COGyZkVX.avif","kabul-plaza-12-s-7_aCnmpI.webp","kabul-plaza-12-s-Wtmed8si.avif","kitchen-day-Bc3mTis5.avif","kitchen-day-D2Dv7HFK.webp","kitchen-day-tall-BY7a6_kk.avif","kitchen-day-tall-C8CPvSJ6.webp","kitchen-night-CAEQWhx9.webp","kitchen-night-DZK8KC44.avif","kitchen-night-tall-BcXzQ2LV.webp","kitchen-night-tall-CnEHTusL.avif","marble-BKeQjZ2f.avif","marble-CloETiVZ.webp","parcel.worker-DJ-aooFn.js","parquet-CPmXi3eN.avif","parquet-DaLeuqsr.webp","plaza-day-CsPLxSR6.webp","plaza-day-DvEwNzot.avif","plaza-night-By0xJbq6.webp","plaza-night-Do2A_1jB.avif","prep.worker-D4Mm6Khj.js","prints-BNdybd7L.webp","prints-BrfbabZR.avif","salon-day-B7lbKpvs.avif","salon-day-Dkj6Bhgk.webp","salon-day-tall-BLytAn32.webp","salon-day-tall-CSpSJ9Pl.avif","salon-night-BemI0Z-Z.webp","salon-night-C5ggKgRK.avif","salon-night-tall-C0j_KI3x.avif","salon-night-tall-FzOtAvwY.webp","src-DhjMpJjr.css","villa-BfEZV5b2.webp","villa-KH-0GKiI.avif","villa-s-CU0xsRDc.avif","villa-s-O4lskRin.webp","villa-tall-Bi5O5gvl.webp","villa-tall-D-prwiw7.avif","villa0-day-5gY2K3Aa.webp","villa0-day-DqWcTl29.avif","villa0-night-CY_LA761.avif","villa0-night-DduE7VaC.webp","villa1-day-BVaUKZeI.webp","villa1-day-C9LOQduP.avif","villa1-night-CkcVcJ_N.avif","villa1-night-D2lF7vm9.webp","villa2-day-CkAaAxX2.webp","villa2-day-DYIIEKj7.avif","villa2-night-CvKy2VaY.webp","villa2-night-DfRGtWO_.avif","wood-B0NVAnLp.webp","draco_decoder-C32yEggz.wasm","draco_decoder-Z1_iN-Ht.wasm","draco_decoder-fzg4nYZr.js","draco_wasm_wrapper-DxJM36Ib.js","draco_wasm_wrapper-fZCQGLGb.js"], SLOW = 4000
+
+/** fixed: نام فایل با هر تغییر نو می‌شود، پس نسخهٔ نگه‌داشته‌شده همیشه درست است. fresh: اول انترنت، تا نشر نو همان وقت دیده شود. هیچ: دست نمی‌زنیم */
+function kind({ method, url }) {
+  const { origin, pathname, searchParams } = new URL(url), what = pathname === '/api/panel' && searchParams.get('do'); if (method !== 'GET' || origin !== location.origin) return
+  if (pathname.startsWith('/nawara-last/projects/') || pathname.endsWith('.js') || pathname.endsWith('.css')) return {key:url}
+  if (pathname.startsWith('/nawara-last/assets/') || what === 'file') return { fixed: true, key: url }
+  if (what === 'list') return { key: url }
+  if (pathname === '/nawara-last/' || pathname === '/nawara-last/en/') return { key: origin + pathname } // لینک یک پروژه (‎?work=) همان صفحه است
+}
+const store = () => caches.open('nawara-last'), find = async (key) => (await store()).match(key, { ignoreVary: true })
+async function keep(key, r) {
+  if (r.status !== 200 || r.redirected) return
+  const c = await store(); if (!key.endsWith('do=list')) return c.put(key, r)
+  const list = await r.clone().text(); await c.put(key, r); for (const { url } of await c.keys()) { const name = new URL(url).searchParams.get('name'); if (name && !list.includes(name)) await c.delete(url) } // پروژه‌یی که پاک یا عوض شده
+}
+async function answer(e, { fixed, key }) {
+  const old = await find(key); if (old && fixed) return old
+  const net = fetch(e.request).then((r) => { e.waitUntil(keep(key, r.clone()).catch(() => {})); return r }); if (!old) return net // جای پر باشد، صفحه همچنان کار می‌دهد
+  return Promise.race([net.then((r) => (r.ok ? r : old), () => old), new Promise((done) => setTimeout(done, SLOW, old))]) // انترنت بسیار کند هم مثل نبودن آن است
+}
+
+addEventListener('install', () => skipWaiting())
+addEventListener('activate', (e) => e.waitUntil((async () => { await clients.claim(); const c = await store(); for (const { url } of await c.keys()) { const { pathname } = new URL(url); if (pathname.startsWith('/nawara-last/assets/') && !ASSETS.includes(pathname.slice(20))) await c.delete(url) } })()))
+addEventListener('fetch', (e) => { const how = kind(e.request); if (how) e.respondWith(answer(e, how)) })
+// چیزهایی که صفحه پیش از آماده شدن این فایل گرفته بود (main.jsx)
+addEventListener('message', (e) => e.waitUntil(Promise.all(e.data.map(async (url) => { const how = kind({ method: 'GET', url }); if (how && !(await find(how.key))) await keep(how.key, await fetch(how.key)) }).map((job) => job.catch(() => {})))))
